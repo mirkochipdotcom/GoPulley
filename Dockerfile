@@ -26,7 +26,7 @@ RUN CGO_ENABLED=1 GOOS=linux \
 
 # ── Stage 2: Runtime ─────────────────────────────────────────────────────────
 # alpine gives us CA certs (needed for LDAPS) and a minimal libc
-FROM alpine:3.24
+FROM alpine:3.25
 
 # apk upgrade: picks up security fixes already in the Alpine repositories
 # before the base image tag is republished (e.g. zlib CVE-2026-4738).
